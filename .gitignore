@@ -1,0 +1,37 @@
+# User-local reference files (never commit)
+_local/
+
+# Disposable build outputs and FetchContent cache
+_build/
+build/
+out/
+CMakeUserPresets.json
+
+# AI-generated temporary artifacts and logs
+_artifacts/
+
+# Visual Studio / IDE files
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+!CMakeLists.txt
+
+# Compiled binaries and shader outputs
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+*.cso
+*.dxil
+
+# ImGui / editor / OS metadata
+imgui.ini
+compile_commands.json
+.cache/
+Thumbs.db
+.DS_Store
